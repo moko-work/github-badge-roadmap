@@ -21,11 +21,12 @@ flowchart TD
 
 | Achievement | How |
 |---|---|
-| <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="44" alt="quickdraw-default"> Quickdraw | Open an issue, close it within **5 minutes** |
-| <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="44" alt="pair-extraordinaire-default"> Pair Extraordinaire | Merge a PR containing a co-authored commit |
-| <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="44" alt="yolo-default"> YOLO | Merge your own PR with no review |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="44" alt="quickdraw-default"> Quickdraw | Open an issue or PR, **close it within 5 minutes** (no merge needed) |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="44" alt="pair-extraordinaire-default"> Pair Extraordinaire | **Merge** a PR containing a co-authored commit |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="44" alt="yolo-default"> YOLO | **Merge** your own PR with no review (closing alone does not count) |
 | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="44" alt="pull-shark-default"> Pull Shark | Merge **2** PRs |
 
+> Quickdraw = close. YOLO / Pair / Pull Shark = merge a PR. Direct commits to main do not count.
 > PR #1 covers Pair + YOLO, PR #2 completes Pull Shark.
 > Co-author line at the end of the commit: `Co-authored-by: Name <email>`
 

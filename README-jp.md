@@ -21,11 +21,12 @@ flowchart TD
 
 | Achievement | 手順 |
 |---|---|
-| <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="44" alt="quickdraw-default"> Quickdraw | Issueを作って**5分以内**に閉じる |
-| <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="44" alt="pair-extraordinaire-default"> Pair Extraordinaire | 共同著者入りのコミットをPRでマージ |
-| <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="44" alt="yolo-default"> YOLO | レビューなしで自分のPRをマージ |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="44" alt="quickdraw-default"> Quickdraw | IssueまたはPRを作って**5分以内に閉じる**（マージ不要） |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="44" alt="pair-extraordinaire-default"> Pair Extraordinaire | 共同著者入りのコミットを含むPRを**マージ** |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="44" alt="yolo-default"> YOLO | 自分のPRをレビューなしで**マージ**（閉じるだけでは不可） |
 | <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="44" alt="pull-shark-default"> Pull Shark | PRを**2本**マージ |
 
+> Quickdraw＝閉じる、YOLO／Pair／Pull Shark＝PRをマージ。mainへ直接コミットしても数えられない。
 > PR1本目で Pair＋YOLO、2本目で Pull Shark。共同著者はコミット末尾に
 > `Co-authored-by: 名前 <メール>`
 
